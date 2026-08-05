@@ -1,0 +1,13 @@
+tipo:Max 98oc:21200:500.0
+tipo:Corriente:16100:500.0
+tipo:Diesel:7000:500.0
+tipo:Premium:23000:500.0
+surtidor:Alejandro:Max 98oc:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+surtidor:Alejandro:Max 98oc:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+surtidor:Manuel:Max 98oc:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+surtidor:Martin:Max 98oc:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+empleado:Andres:0
+empleado:Alejandro:0
+empleado:Martin:0
+empleado:Daniel:0
+empleado:Manuel:0
